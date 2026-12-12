@@ -1,0 +1,6 @@
+fastapi[standard]
+pydantic
+firebase-admin
+redis
+pika 
+prometheus-client

@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase credentials and configuration
+firebase_credentials.json
+firebase-adminsdk-*.json
+serviceAccountKey.json
+frontend/firebase-config.js
+*.pem
+*.key
+
+# Local database files
+/data/
+/database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
